@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Nafian Nazat Mahid
-**A passionate Software Engineer || Problem Solver || Backend Developer**
+**Aspiring Software Engineer || Problem Solver**
 
 Email Me 👉 ✉️ **nafiannazat04@gmail.com** For Collaboration/Project or Anything Else.
 
